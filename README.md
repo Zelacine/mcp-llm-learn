@@ -6,6 +6,8 @@ Join Nicholas Renotte, Head of AI Developer Advocacy at IBM, as he kicks off the
 
 https://www.youtube.com/watch?v=XkCn_VP5gxU
 
+https://github.com/nicknochnack?tab=repositories
+
 
 ### Change code agent.py
 add except 
